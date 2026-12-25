@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "blockchain": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "mcp/server.ts"
+      ],
+      "env": {}
+    }
+  }
+}

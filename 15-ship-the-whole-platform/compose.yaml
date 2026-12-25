@@ -1,0 +1,88 @@
+services:
+  chain:
+    build: { context: ., dockerfile: docker/node.Dockerfile }
+    image: platform-node
+    working_dir: /app/chain
+    command: npx hardhat node
+    ports: ["127.0.0.1:8545:8545"]
+    healthcheck:
+      test: node -e "fetch('http://127.0.0.1:8545').catch(() => process.exit(1))"
+      interval: 2s
+      retries: 30
+
+  records:
+    build: { context: ., dockerfile: docker/python.Dockerfile }
+    image: platform-python
+    command: python record.py
+    volumes: ["./shared:/app/shared"]
+
+  setup:
+    image: platform-node
+    working_dir: /app/chain
+    command: >
+      sh -c "node scripts/there.ts || (node scripts/setup.ts &&
+      node scripts/oracle.ts && node scripts/registry.ts &&
+      node scripts/register.ts && node scripts/register.ts program.json)"
+    environment: { CHAIN: "http://chain:8545" }
+    volumes: ["./shared:/app/shared"]
+    depends_on:
+      chain: { condition: service_healthy }
+      records: { condition: service_completed_successfully }
+
+  indexer:
+    image: platform-node
+    working_dir: /app/indexer
+    command: node index.ts
+    environment: { CHAIN: "http://chain:8545" }
+    volumes: ["./shared:/app/shared", "data:/app/data"]
+    init: true
+    restart: unless-stopped
+    depends_on:
+      setup: { condition: service_completed_successfully }
+
+  service:
+    image: platform-python
+    command: uvicorn main:app --host 0.0.0.0 --port 8025
+    ports: ["127.0.0.1:8025:8025"]
+    environment:
+      CHAIN: http://chain:8545
+      OLLAMA: http://host.docker.internal:11434
+    volumes: ["data:/app/data"]
+    init: true
+    restart: unless-stopped
+    depends_on:
+      setup: { condition: service_completed_successfully }
+
+  checker:
+    image: platform-python
+    command: uvicorn checker:app --host 0.0.0.0 --port 8026
+    ports: ["127.0.0.1:8026:8026"]
+    volumes: ["./shared:/app/shared:ro"]
+    init: true
+    restart: unless-stopped
+    depends_on:
+      setup: { condition: service_completed_successfully }
+
+  worker:
+    image: platform-node
+    working_dir: /app/worker
+    command: node worker.ts
+    env_file: worker/.env
+    environment:
+      CHAIN: http://chain:8545
+      SERVICE: http://service:8025
+    volumes: ["./shared:/app/shared"]
+    init: true
+    restart: unless-stopped
+    depends_on:
+      setup: { condition: service_completed_successfully }
+
+  web:
+    build: { context: ., dockerfile: docker/web.Dockerfile }
+    ports: ["127.0.0.1:8080:80"]
+    init: true
+    restart: unless-stopped
+    depends_on: [service, checker]
+
+volumes:
+  data:

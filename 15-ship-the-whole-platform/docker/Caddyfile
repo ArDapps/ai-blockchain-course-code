@@ -1,0 +1,17 @@
+:80
+
+@service path /activity /ask /decide /health /prove /review
+handle @service {
+	reverse_proxy service:8025
+}
+
+@checker path /check /parts /registry
+handle @checker {
+	reverse_proxy checker:8026
+}
+
+handle {
+	root * /srv
+	try_files {path} /index.html
+	file_server
+}

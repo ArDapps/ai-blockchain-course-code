@@ -20,9 +20,10 @@ The finished code of every episode of **AI & Blockchain Development: Solidity, P
 | 12 | [Build an AI Wallet Copilot That Asks Before It Acts](12-build-an-ai-wallet-copilot-that-asks-before-it-acts/) |
 | 13 | [Prove Which AI Model Made This](13-prove-which-ai-model-made-this/) |
 | 14 | [Verify AI With Zero-Knowledge Proofs](14-verify-ai-with-zero-knowledge-proofs/) |
+| 15 | [Ship the Whole Platform](15-ship-the-whole-platform/) |
 
 ## Before you start
 
 - The projects need [Node.js](https://nodejs.org) 24 or newer and [uv](https://docs.astral.sh/uv/), which also installs Python. From episode 5 on, [Ollama](https://ollama.com) runs the model on your own computer. Each README says what its episode needs.
 - Everything runs on a local test network. The accounts and keys you see belong to Hardhat, are the same for everybody, and are public. Never use them on a real network, and never send real money to them.
-- Episode 15 follows.
+- Episode 15 runs in [Docker](https://www.docker.com/products/docker-desktop/), so it needs no Node or Python of its own.
