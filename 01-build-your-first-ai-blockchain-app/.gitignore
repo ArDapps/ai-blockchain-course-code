@@ -1,0 +1,10 @@
+# Made on your machine by the commands in the README
+node_modules/
+.venv/
+__pycache__/
+dist/
+chain/artifacts/
+chain/cache/
+chain/contract.json
+web/src/contract.json
+.DS_Store

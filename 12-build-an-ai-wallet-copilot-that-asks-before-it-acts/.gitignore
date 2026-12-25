@@ -1,0 +1,20 @@
+# Made on your machine by the commands in the README
+node_modules/
+.venv/
+__pycache__/
+dist/
+chain/artifacts/
+chain/cache/
+chain/contract.json
+chain/oracle.json
+indexer/activity.db
+indexer/activity.db-wal
+indexer/activity.db-shm
+service/activity.csv
+service/model-1.joblib
+service/.env
+service/index.json
+service/review.json
+service/report.md
+worker/.env
+.DS_Store
