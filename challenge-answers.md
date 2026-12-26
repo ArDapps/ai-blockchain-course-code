@@ -2,6 +2,23 @@
 
 Every lesson ends with a small challenge. Try it first. These are the answers, with the code to copy.
 
+## Basics before you start: a third thing, and the sum
+
+In `list.json`, a comma after the bread, and a new line:
+
+```json
+  { "name": "eggs", "price": 0.3, "amount": 10 }
+```
+
+At the end of `total.py`, without spaces in front:
+
+```py
+total = sum(cost(item) for item in items)
+print(f"Together: {total} euros")
+```
+
+`uv run total.py` now ends with `Together: 9.0 euros`. The code of the lesson: [basics-before-you-start](basics-before-you-start/).
+
 ## Episode 1: an honest message when the service is down
 
 `loadReport` throws an error when it can't reach the service. Catch it, and show it on the card. Check the request number before you show the error, too. Episode 2 builds exactly this on screen, so you can compare: [web/src/App.tsx](02-train-a-model-on-blockchain-activity/web/src/App.tsx).

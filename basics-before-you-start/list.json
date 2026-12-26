@@ -1,0 +1,4 @@
+[
+  { "name": "milk", "price": 1.5, "amount": 2 },
+  { "name": "bread", "price": 3, "amount": 1 }
+]

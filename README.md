@@ -4,6 +4,8 @@ The finished code of every episode, one folder for each. Every folder is a compl
 
 The answers to the challenges are in [challenge-answers.md](challenge-answers.md).
 
+Is this your very first code? Start with [Basics before you start](basics-before-you-start/).
+
 | Episode | Code |
 |---|---|
 | 1 | [Build Your First AI + Blockchain App](01-build-your-first-ai-blockchain-app/) |
