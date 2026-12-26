@@ -1,0 +1,4 @@
+# Made on your machine by the commands in the README
+.venv/
+by_product.csv
+.DS_Store

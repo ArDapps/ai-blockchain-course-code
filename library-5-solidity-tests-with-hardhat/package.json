@@ -1,0 +1,17 @@
+{
+  "name": "tip-jar",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "forge-std": "https://github.com/foundry-rs/forge-std/archive/refs/tags/v1.16.2.tar.gz",
+    "hardhat": "^3.25.0"
+  }
+}

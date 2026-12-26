@@ -1,0 +1,7 @@
+# Made on your machine by the commands in the README
+node_modules/
+artifacts/
+cache/
+coverage/
+types/
+.DS_Store

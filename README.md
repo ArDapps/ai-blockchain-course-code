@@ -1,8 +1,6 @@
 # AI + Blockchain course: the code
 
-The finished code of every episode of **AI & Blockchain Development: Solidity, Python, React & Web3** by Bahaa Taha. Every folder is a complete project: open the episode you're on, and follow its README from the first line.
-
-[The course on Udemy](https://www.udemy.com/course/ai-blockchain-development-solidity-python-react-web3/)
+The finished code of every episode, one folder for each. Every folder is a complete project: open the one you're watching and follow its README.
 
 | Episode | Code |
 |---|---|
@@ -22,8 +20,17 @@ The finished code of every episode of **AI & Blockchain Development: Solidity, P
 | 14 | [Verify AI With Zero-Knowledge Proofs](14-verify-ai-with-zero-knowledge-proofs/) |
 | 15 | [Ship the Whole Platform](15-ship-the-whole-platform/) |
 
-## Before you start
+## Library lessons
 
-- The projects need [Node.js](https://nodejs.org) 24 or newer and [uv](https://docs.astral.sh/uv/), which also installs Python. From episode 5 on, [Ollama](https://ollama.com) runs the model on your own computer. Each README says what its episode needs.
-- Everything runs on a local test network. The accounts and keys you see belong to Hardhat, are the same for everybody, and are public. Never use them on a real network, and never send real money to them.
-- Episode 15 runs in [Docker](https://www.docker.com/products/docker-desktop/), so it needs no Node or Python of its own.
+Short lessons about one library or tool each, with a small project of their own.
+
+| Library lesson | Code |
+|---|---|
+| 1 | [NumPy and pandas](library-1-numpy-and-pandas/) |
+| 2 | [scikit-learn](library-2-scikit-learn/) |
+| 3 | [Tailwind CSS](library-3-tailwind-css/) |
+| 4 | [SQLite and SQL](library-4-sqlite-and-sql/) |
+| 5 | [Solidity Tests With Hardhat](library-5-solidity-tests-with-hardhat/) |
+| 6 | [Slither](library-6-slither/) |
+| 7 | [Zod](library-7-zod/) |
+| 8 | [The TypeScript SDK of the Model Context Protocol](library-8-the-typescript-sdk-of-the-model-context-protocol/) |

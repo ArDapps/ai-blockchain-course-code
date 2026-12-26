@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "guesthouse": { "command": "node", "args": ["server.ts"] }
+  }
+}
