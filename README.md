@@ -2,6 +2,8 @@
 
 The finished code of every episode, one folder for each. Every folder is a complete project: open the one you're watching and follow its README.
 
+The answers to the challenges are in [challenge-answers.md](challenge-answers.md).
+
 | Episode | Code |
 |---|---|
 | 1 | [Build Your First AI + Blockchain App](01-build-your-first-ai-blockchain-app/) |
