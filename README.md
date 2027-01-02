@@ -24,6 +24,14 @@ Is this your very first code? Start with [Basics before you start](basics-before
 | 14 | [Verify AI With Zero-Knowledge Proofs](14-verify-ai-with-zero-knowledge-proofs/) |
 | 15 | [Ship the Whole Platform](15-ship-the-whole-platform/) |
 
+## Full projects
+
+One long video each, from an empty folder to the internet.
+
+| Project | Code |
+|---|---|
+| BlockPay | [Build a Crypto Checkout from Scratch](blockpay-crypto-checkout/) |
+
 ## Library lessons
 
 Short lessons about one library or tool each, with a small project of their own.
